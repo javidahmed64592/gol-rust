@@ -4,7 +4,6 @@ version = "0.1.0"
 description = "GPU-accelerated Conway's Game of Life and SmoothLife in Rust."
 edition = "2024"
 repository = "https://github.com/javidahmed64592/gol-rust"
-homepage = "https://github.com/javidahmed64592/gol-rust"
 license = "MIT"
 authors = ["Javid Ahmed <javidahmed@icloud.com>"]
 
