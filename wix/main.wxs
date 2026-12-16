@@ -61,7 +61,7 @@
     <Product
         Id='*'
         Name='gol-rust'
-        UpgradeCode='F907DF88-7AA9-4257-AD19-515DF69BAAC3'
+        UpgradeCode='589481EB-76DD-41F2-BD25-CB2D544DC3BB'
         Manufacturer='Javid Ahmed'
         Language='1033'
         Codepage='1252'
@@ -110,7 +110,7 @@
                     -->
 
                     <Directory Id='Bin' Name='bin'>
-                        <Component Id='Path' Guid='EF829ECD-A13B-4D95-8332-5847850B2EC3' KeyPath='yes'>
+                        <Component Id='Path' Guid='8748ECD0-68C6-437F-9E21-0A1427EABCB3' KeyPath='yes'>
                             <Environment
                                 Id='PATH'
                                 Name='PATH'
