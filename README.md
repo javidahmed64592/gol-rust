@@ -31,6 +31,8 @@ cargo run --release
 
 Edit `gol.toml` and restart to apply changes.
 
+For development, see the [maintenance guide](docs/maintenance_guide.md).
+
 ## Controls
 
 | Key | Action |
