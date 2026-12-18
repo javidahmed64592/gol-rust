@@ -1,9 +1,20 @@
+//! GPU-accelerated Conway's Game of Life and SmoothLife.
+//!
+//! The simulation and the drawing both run on the GPU with `wgpu`. The CPU only handles
+//! the window, keyboard input, timing and seeding. Settings come from `gol.toml`.
+//!
+//! See the [`maintenance_guide`] for how to set up a development environment.
+
 mod config;
 mod gpu_context;
 mod gpu_renderer;
 mod gpu_sim;
 mod grid;
 mod patterns;
+
+#[cfg(doc)]
+#[doc = include_str!("../docs/maintenance_guide.md")]
+mod maintenance_guide {}
 
 use config::Config;
 use gpu_context::GpuContext;
